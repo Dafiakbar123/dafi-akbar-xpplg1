@@ -1,0 +1,92 @@
+*,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(255, 255, 255);
+}
+
+.logo {
+  font-size: 38px;
+  color: black;
+  font-weight: 500;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo:hover {
+  color: rgb(238, 255, 162);
+  text-shadow: 0 0 30px white, 0 0 60px rgb(248, 255, 181);
+}
+
+nav {
+  background-color: rgb(197, 195, 195);
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1rem 2rem;
+  list-style: none;
+}
+nav div img {
+  width: 50px;
+}
+nav ul li a {
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  padding: 8px 0;
+  transition: all;
+  transition-duration: 300ms;
+}
+nav ul li a:hover {
+  border-bottom: 1px solid rgb(0, 0, 0);
+}
+projek h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.semua {
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  color: rgb(0, 0, 0);
+  gap: 40px;
+  padding: 25px 15% 0;
+  min-height: 75vh;
+  width: 100%;
+}
+
+.utama {
+  margin: 30px 0;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+p {
+  font-size: 15;
+}
+button {
+  margin: 30px;
+  padding: 7px;
+  font-size: 15;
+  border-bottom: 25%;
+  width: 100px;
+  border-radius: 25%%;
+  background-color: rgb(252, 2, 2);
+}
+.foto {
+  /* display: flex; */
+  /* justify-content: space-between; */
+  width: 250px;
+  border-radius: 25%;
+  box-shadow: 0 0 10px;
+}
